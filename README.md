@@ -8,13 +8,15 @@ compétences, mentalité, ambitions, journal et contact.
 2. Cliquez **Add New → Project** et importez `prince-simbi-portfolio`
 3. Cliquez **Deploy** — aucune configuration nécessaire (site statique HTML/CSS/JS)
 
-## ✏️ Ajouter un projet
-Ouvrez `js/projects.js`, copiez un bloc dans `PROJECTS`, modifiez le titre, la description,
-les technologies et les liens (`downloadUrl`, `codeUrl`). La page `projets.html` se met à jour automatiquement.
-Les compétences sont affichées dans `competences.html` et les entrées du journal dans `journal.html`.
+## ✏️ Mettre à jour le contenu
+`CONTENU-PORTFOLIO.md` est le formulaire de référence pour toutes les pages : accueil, à propos,
+projets, compétences, mentalité, ambitions, journal et contact. Remplissez ou modifiez les valeurs
+dans ce fichier, puis transmettez-le à l'assistant pour qu'il reporte les changements dans le site.
+Le fichier Markdown ne met pas les pages à jour automatiquement.
 
 ## 🛠️ Structure
 - `index.html` — accueil
+- `CONTENU-PORTFOLIO.md` — formulaire de contenu à remplir avant une mise à jour du site
 - `a-propos.html` — présentation
 - `projets.html` — projets
 - `competences.html` — compétences
