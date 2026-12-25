@@ -105,7 +105,7 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
   - Intelligence artificielle
   - GitHub
 - Statut : Publié
-- Lien de téléchargement :
+- Lien de téléchargement :https://github.com/PrinceSimbi-oss/projets-downloads/releases/download/v3.8/SiryxCleaner-v3_8.apk
 - Lien du code source :
 
 ## Compétences — `competences.html`
