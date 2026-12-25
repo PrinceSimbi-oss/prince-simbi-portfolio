@@ -8,16 +8,14 @@
 
 const PROJECTS = [
   {
-    title: "Prince Simbi Portfolio",
-    description: "Mon portfolio officiel — cet espace public où je partage mes projets, mes ambitions, ma mentalité et mon apprentissage quotidien. Le site que vous êtes en train de visiter !",
-    category: "site",
-    categoryLabel: "Site web",
-    emoji: "🌐",
-    gradient: ["#7c3aed", "#22d3ee"],
-    tech: ["HTML", "CSS", "JavaScript", "Vercel"],
-    downloadUrl: "https://github.com/PrinceSimbi-oss/prince-simbi-portfolio/archive/refs/heads/main.zip",
-    codeUrl: "https://github.com/PrinceSimbi-oss/prince-simbi-portfolio",
-    status: "Publié"
+    title: "Agent IA Immobilier",
+    description: "Un assistant intelligent conçu pour aider les particuliers et professionnels de l'immobilier à qualifier les besoins, rechercher des biens pertinents et faciliter les premières étapes d'un projet immobilier.",
+    category: "ia",
+    categoryLabel: "Agent IA",
+    emoji: "🏠",
+    gradient: ["#f97316", "#22d3ee"],
+    tech: ["Intelligence artificielle", "Automatisation", "Immobilier"],
+    status: "En cours"
   }
   /* ── AJOUTEZ VOS PROJETS ICI ──
   ,
@@ -69,8 +67,8 @@ function renderProjects() {
         <p>${p.description}</p>
         <div class="project-tech">${p.tech.map(t => `<span>${t}</span>`).join('')}</div>
         <div class="project-actions">
-          <a class="btn-download" href="${p.downloadUrl}" target="_blank" rel="noopener">⬇ Télécharger</a>
-          <a class="btn-code" href="${p.codeUrl}" target="_blank" rel="noopener">⌨ Code source</a>
+          ${p.downloadUrl ? `<a class="btn-download" href="${p.downloadUrl}" target="_blank" rel="noopener">⬇ Télécharger</a>` : ""}
+          ${p.codeUrl ? `<a class="btn-code" href="${p.codeUrl}" target="_blank" rel="noopener">⌨ Code source</a>` : ""}
         </div>
       </div>
     </article>`).join('');
