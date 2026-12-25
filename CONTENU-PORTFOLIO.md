@@ -265,7 +265,7 @@ Pour chaque projet, remplis un bloc. Les liens de téléchargement et de code so
 - Titre : Me contacter
 - Texte d'introduction : Un projet, une collaboration, une question ou simplement envie
   d'échanger ? Écrivez-moi.
-- Adresse e-mail : contact@prince-simbi.dev
+- Adresse e-mail : princesimbi.pro@gmail.com
 - Profil GitHub : https://github.com/PrinceSimbi-oss
 - Choix du sujet :
   - Collaboration sur un projet
