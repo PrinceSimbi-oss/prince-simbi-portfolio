@@ -425,6 +425,19 @@ a:hover { color: var(--cyan); }
 .mindset-icon { font-size: 2.4rem; margin-bottom: 18px; }
 .mindset-card h2, .mindset-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
 .mindset-card p { color: var(--text-dim); font-size: .97rem; }
+.mindset-article {
+  max-width: 900px; margin: 0 auto 32px; padding: 36px;
+  background: var(--surface); border: 1px solid var(--border-soft); border-radius: var(--radius);
+}
+.mindset-article:last-child { margin-bottom: 0; }
+.mindset-article h2 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 10px 0 24px; }
+.mindset-article h3 { font-size: 1.2rem; margin: 28px 0 12px; }
+.mindset-article p, .mindset-article li { color: var(--text-dim); font-size: 1rem; }
+.mindset-article p { margin: 0 0 18px; }
+.mindset-article ul { display: grid; gap: 12px; padding-left: 24px; margin-bottom: 18px; }
+.mindset-article strong { color: var(--text); }
+.mindset-quote { margin: 28px auto; }
+.mindset-quote p { color: var(--text); margin-bottom: 0; }
 
 .quote {
   max-width: 760px; margin: 64px auto 0; text-align: center;
@@ -564,6 +577,7 @@ a:hover { color: var(--cyan); }
 @media (max-width: 640px) {
   .section { padding: 76px 0; }
   .page-section { padding-top: 120px; }
+  .mindset-article { padding: 26px 22px; }
   .form-row { grid-template-columns: 1fr; }
   .hero-stats { gap: 20px; padding: 20px; }
   .stat-divider { display: none; }
