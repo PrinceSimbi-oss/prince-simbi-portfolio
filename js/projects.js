@@ -30,6 +30,7 @@ const PROJECTS = [
     gradient: ["#16a34a", "#22d3ee"],
     tech: ["Android", "Kotlin", "Java", "Jetpack Compose", "Material Design", "Gradle", "Intelligence artificielle", "GitHub"],
     downloadUrl: "https://github.com/PrinceSimbi-oss/projets-downloads/releases/download/v3.8/SiryxCleaner-v3_8.apk",
+    downloadLabel: "Télécharger la version Android",
     status: "Publié"
   }
   /* ── AJOUTEZ VOS PROJETS ICI ──
@@ -101,7 +102,7 @@ function renderProjects() {
         <div class="project-description">${(Array.isArray(p.description) ? p.description : [p.description]).map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join('')}</div>
         <div class="project-tech">${p.tech.map(t => `<span>${escapeHtml(t)}</span>`).join('')}</div>
         <div class="project-actions">
-          ${p.downloadUrl ? `<a class="btn-download" href="${escapeHtml(safeExternalUrl(p.downloadUrl))}" target="_blank" rel="noopener">⬇ Télécharger</a>` : ""}
+          ${p.downloadUrl ? `<a class="btn-download" href="${escapeHtml(safeExternalUrl(p.downloadUrl))}" target="_blank" rel="noopener">⬇ ${escapeHtml(p.downloadLabel || "Télécharger")}</a>` : ""}
           ${p.codeUrl ? `<a class="btn-code" href="${escapeHtml(safeExternalUrl(p.codeUrl))}" target="_blank" rel="noopener">⌨ Code source</a>` : ""}
         </div>
       </div>
