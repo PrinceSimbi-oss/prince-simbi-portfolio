@@ -96,8 +96,15 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 - Libellé de catégorie :
 - Icône : ajoute une icône appropriée toi même copilote
 - Technologies / mots-clés : 
-  - 
-- Statut : En cours / Publié / Bientôt
+  - Android
+  - Kotlin
+  - Java
+  - Jetpack Compose
+  - Material Design
+  - Gradle
+  - Intelligence artificielle
+  - GitHub
+- Statut : Publié
 - Lien de téléchargement :
 - Lien du code source :
 
