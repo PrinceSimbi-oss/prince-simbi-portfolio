@@ -128,7 +128,7 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 
 ### Compétence
 
-- Nom : Intelligence Artificielle
+- Nom : Intelligence Artificielle / ML DP
 - Icône : 🤖
 - Niveau : 55 %
 - Libellé du niveau : En progression
@@ -168,118 +168,8 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 
 ## Mentalité — `mentalite.html`
 
-### Principe
+  ### Ma mentalité dans la catégorie professionnelle
 
-- Titre : Vision claire
-- Icône : 🎯
-- Description : Savoir où je vais avant de partir. Chaque objectif est écrit, chaque étape est
-  planifiée, chaque action sert la vision.
 
-### Principe
 
-- Titre : Discipline quotidienne
-- Icône : 🔥
-- Description : La motivation démarre, la discipline termine. J'avance chaque jour, même quand
-  c'est difficile, même quand personne ne regarde.
-
-### Principe
-
-- Titre : Apprendre chaque jour
-- Icône : 📚
-- Description : Le développement personnel et les compétences techniques ne s'arrêtent jamais.
-  Un jour sans apprentissage est un jour perdu.
-
-### Principe
-
-- Titre : Créer, pas seulement consommer
-- Icône : 🛠️
-- Description : Je construis des projets réels, publiés et utilisables. Apprendre par la pratique,
-  livrer quelque chose de concret.
-
-### Principe
-
-- Titre : Indépendance financière
-- Icône : 💎
-- Description : Construire des revenus grâce à mes compétences et mes projets. La liberté
-  financière est un objectif, pas un rêve.
-
-### Principe
-
-- Titre : Partager publiquement
-- Icône : 🤝
-- Description : Tout ce que j'apprends et crée est partagé ici. La transparence inspire, attire
-  les bonnes personnes et crée des opportunités.
-
-### Nouveau principe (copier ce bloc)
-
-- Titre :
-- Icône :
-- Description :
-
-- Citation : « Le succès n'est pas un événement, c'est une habitude quotidienne. »
-- Auteur de la citation : Prince Simbi
-
-## Ambitions — `ambitions.html`
-
-### Objectif
-
-- Période : Aujourd'hui
-- Titre : Construire & publier
-- Description : Lancer mes premiers projets, les publier sur ce portfolio et apprendre par la
-  pratique chaque jour.
-
-### Objectif
-
-- Période : Court terme
-- Titre : Grandir en compétences
-- Description : Maîtriser le développement web et les outils d'IA, livrer des projets toujours
-  plus avancés et utiles.
-
-### Objectif
-
-- Période : Moyen terme
-- Titre : Monétiser mes projets
-- Description : Transformer mes applications et programmes en revenus réels et bâtir mon
-  indépendance financière.
-
-### Objectif
-
-- Période : Long terme
-- Titre : Impacter à grande échelle
-- Description : Créer des produits utilisés par des milliers de personnes et inspirer d'autres
-  à construire leur propre parcours.
-
-### Nouvel objectif (copier ce bloc)
-
-- Période :
-- Titre :
-- Description :
-
-## Journal — `journal.html`
-
-### Entrée
-
-- Date : 23 décembre 2026
-- Titre : Lancement de mon portfolio officiel 🎉
-- Texte : J'ai créé mon espace public : Prince Simbi Portfolio. Un site qui raconte qui je suis,
-  mes projets, mes ambitions et ma mentalité. Chaque nouveau projet que je lancerai sera publié
-  ici, téléchargeable et utilisable par tous. Ce n'est que le début.
-
-### Nouvelle entrée (copier ce bloc)
-
-- Date :
-- Titre :
-- Texte :
-
-## Contact — `contact.html`
-
-- Titre : Me contacter
-- Texte d'introduction : Un projet, une collaboration, une question ou simplement envie
-  d'échanger ? Écrivez-moi.
-- Adresse e-mail : princesimbi.pro@gmail.com
-- Profil GitHub : https://github.com/PrinceSimbi-oss
-- Choix du sujet :
-  - Collaboration sur un projet
-  - Question sur un projet
-  - Opportunité professionnelle
-  - Autre demande
+  ### Ma mentalité dans la catégorie professionnelle
