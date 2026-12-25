@@ -219,4 +219,6 @@ Juste prendre une toute petite décision, je dis bien toute petite  que tu respe
 
 Peu importe le temps que ça prendra, tu y arrivera tôt ou tard, pas besoin de te comparer aux autres. 
 
-- Ne te compare jamais aux autres ! 
+- Ne te compare jamais aux autres !
+
+Analyse le niveau des autres mais ne te comparer jamais au autres. Ne te compare qu'au toi d'hier. 
