@@ -80,7 +80,7 @@ if (year) year.textContent = new Date().getFullYear();
   if (!el) return;
   const words = [
     'Créateur de projets 🚀',
-    'Développeur en devenir 💻',
+    'Développeur de modèle IA 💻',
     'Esprit entrepreneurial 💼',
     'Apprenant chaque jour 📚',
     'Bâtisseur d\'indépendance financière 💎'
@@ -109,7 +109,7 @@ if (year) year.textContent = new Date().getFullYear();
         const p = Math.min((now - start) / 1600, 1);
         el.textContent = Math.floor(target * (1 - Math.pow(1 - p, 3)));
         if (p < 1) requestAnimationFrame(step);
-        else el.textContent = target + (target === 100 ? '%' : target === 365 ? '' : '+');
+        else el.textContent = target + (el.dataset.suffix ?? (target === 100 ? '%' : target === 365 ? '' : '+'));
       })(start);
       io.unobserve(el);
     });
@@ -203,6 +203,6 @@ if (year) year.textContent = new Date().getFullYear();
     );
     status.className = 'form-status success';
     status.textContent = '✉️ Votre messagerie va s\'ouvrir avec le message pré-rempli. Merci !';
-    window.location.href = `mailto:contact@prince-simbi.dev?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:princesimbi.pro@gmail.com?subject=${subject}&body=${body}`;
   });
 })();

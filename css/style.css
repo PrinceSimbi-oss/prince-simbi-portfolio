@@ -355,7 +355,13 @@ a:hover { color: var(--cyan); }
 
 .project-body { padding: 26px; display: flex; flex-direction: column; flex: 1; }
 .project-body h3 { font-size: 1.35rem; margin-bottom: 10px; }
-.project-body p { color: var(--text-dim); font-size: .97rem; flex: 1; }
+.project-description { flex: 1; }
+.project-description p { color: var(--text-dim); font-size: .97rem; margin-bottom: 12px; }
+.project-description p:last-child { margin-bottom: 0; }
+.project-status {
+  align-self: flex-start; margin: 2px 0 12px; padding: 4px 10px; border-radius: 999px;
+  background: rgba(34, 211, 238, .1); color: var(--cyan-light); font-size: .78rem; font-weight: 600;
+}
 .project-tech { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 22px; }
 .project-tech span {
   font-family: 'JetBrains Mono', monospace; font-size: .75rem;
