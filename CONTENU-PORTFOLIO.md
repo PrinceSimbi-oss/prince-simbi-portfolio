@@ -168,7 +168,7 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 
 ## Mentalité — `mentalite.html`
 
-  ### Ma mentalité dans la catégorie professionnelle
+  ### Ma mentalité: professionnelle
 
 - Le succès pour moi ?
 
@@ -192,33 +192,15 @@ Pour croire à cette phrase, tout dépend simplement de son angle de perception.
 
 
 
-  ### Ma mentalité dans la catégorie personnelle et sociale
-
-
-Ma mentalité personnelle, mon développement personnel, etc, repose principalement sur certains principes majeurs... " le jugement, la paix, la lucidité, La Vérité, les émotions "
-
-Chacune de ces choses son liées entre elles et ces toutes c'est chose qui me rende meilleur chaque jour un peu plus. 
-
-- Pourquoi je parle du jugement ? 
-
-Pour moi le jugement est comme un condiment, ou une épice. C'est principalement lui qui influence le goût de l'émotion. 
-
-Un jugement négatif entraîne forcément des émotion négatives, jamais le contraire. Un jugement positif n'entraîne que des émotions simples et positives, et un jugement neutre ou aucun jugement n'entraîne même pas d'émotions particulier, juste de l'intention et du détachement. 
-
-Un jugement porté sur ta propres personne, ex: "Franchement je suis trop faible, j'arriverai jamais à atteindre mes objectifs, je suis trop nul."
-
-Tu portes ce jugement sur toi même simplement parce que tu as manqué à ta parole. 
-
-Constater que tu es faible peut être un fait, ça ce n'est pas un problème, mais rester faible c'est ça qui est un problème. 
-
-Et ce qui t'empêche de te lever c'est simplement parce que tu pense que la vie est dure, que tu n'y arrivera pas. 
-
-Tu n'a aucune obligation de quitter ta marche à 4 pattes à champion du mon des athlètes. 
-
-Juste prendre une toute petite décision, je dis bien toute petite  que tu respect chaque jour sera déjà le début car après avoir compris que tu peux vraiment respecter ta parole sur un détail, tu auras le courage et même l'envi d'augmenter le niveau un tout petit peu, pas d'un grand pas d'un coup, juste un autre petit détail en plus à respecter. 
-
-Peu importe le temps que ça prendra, tu y arrivera tôt ou tard, pas besoin de te comparer aux autres. 
-
-- Ne te compare jamais aux autres !
-
-Analyse le niveau des autres mais ne te comparer jamais au autres. Ne te compare qu'au toi d'hier. 
+  ### Ma mentalité : sphère personnelle et sociale
+​Mon développement personnel repose sur cinq piliers liés entre eux : le jugement, la paix, la lucidité, la vérité et les émotions. Ensemble, ils me tirent vers le haut, un peu plus chaque jour.
+​Pourquoi je commence par le jugement
+​Pour moi, le jugement agit comme une épice : c’est lui qui donne sa saveur à l’émotion.
+​Jugement négatif : il nourrit presque toujours des émotions lourdes ou négatives.
+​Jugement positif : il ouvre plus facilement sur des émotions simples et positives.
+​Absence de jugement (ou neutralité) : elle laisse place à l’intention, au calme et au détachement.
+​Le piège le plus dur reste le jugement porté contre soi-même : « Franchement, je suis trop faible, je n’y arriverai jamais, je suis nul. » Souvent, cette violence naît d’une promesse non tenue.
+​Reconnaître un manque ou une limite peut être un fait — ce n’est pas dramatique en soi. Y rester figé, en revanche, devient un problème. Et ce qui empêche de se relever, c’est souvent la conviction que la vie est trop dure et que l’issue est déjà perdue.
+​Tu n’as pas à passer de la marche à quatre pattes au titre de champion du monde en un jour. Prends une décision minuscule, vraiment minuscule, et tiens-la aujourd’hui. Prouver à toi-même que ta parole vaut quelque chose sur un détail te donnera le courage — et l’envie — d’ajouter un micro-niveau demain. Peu importe le temps que ça prend : la régularité finit par payer.
+​Ne te compare jamais aux autres
+​Observe le niveau des autres pour comprendre ce qui est possible, mais ne te mesure pas à eux. Le seul repère utile, c’est toi-même hier. 
