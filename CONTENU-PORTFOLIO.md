@@ -47,7 +47,7 @@ du site seront modifiées à partir des informations que tu ajoutes ici.
 - Présentation courte : Bienvenue dans mon espace public. Ici, je partage mon développement
   personnel, mes ambitions professionnelles, mes projets et ma mentalité.
 - Présentation :
-  > Je suis convaincu que la réussite se construit jour après jour, par l'apprentissage constant,
+  > Je suis convaincu que la réussite se construit pas par un travail acharné continu, mais par un travail intelligent et l'apprentissage constant,
   > la discipline et la création. Chaque projet que je lance — application, programme ou outil —
   > est publié sur ce portfolio pour que vous puissiez le découvrir.
 - Autre texte :
