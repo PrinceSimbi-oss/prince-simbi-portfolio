@@ -27,7 +27,7 @@ du site seront modifiées à partir des informations que tu ajoutes ici.
 - Nom affiché : Prince Simbi
 - Rôles qui défilent :
   - Créateur de projets 🚀
-  - Développeur en devenir 💻
+  - Développeur de modèle IA 💻
   - Esprit entrepreneurial 💼
   - Apprenant chaque jour 📚
   - Bâtisseur d'indépendance financière 💎
@@ -36,14 +36,14 @@ du site seront modifiées à partir des informations que tu ajoutes ici.
 - Bouton principal : Découvrir mes projets
 - Bouton secondaire : Apprendre à me connaître
 - Statistiques de l'accueil :
-  - Projet en cours : 1
+  - Projet en cours : 5
   - Jours d'apprentissage par an : 365
   - Détermination : 100 %
 
 ## À propos — `a-propos.html`
 
 - Nom : Prince Simbi
-- Rôle : Créateur · Développeur en devenir · Entrepreneur
+- Rôle : Créateur de système intelligent · Développeur IA · Entrepreneur
 - Présentation courte : Bienvenue dans mon espace public. Ici, je partage mon développement
   personnel, mes ambitions professionnelles, mes projets et ma mentalité.
 - Présentation :
@@ -61,7 +61,7 @@ du site seront modifiées à partir des informations que tu ajoutes ici.
   - 🤖 Technologie & IA
   - 💰 Indépendance financière
 - Profil GitHub : https://github.com/PrinceSimbi-oss
-- Adresse e-mail : contact@prince-simbi.dev
+- Adresse e-mail : princesimbi.pro@gmail.com 
 
 ## Projets — `projets.html`
 
@@ -73,7 +73,7 @@ Pour chaque projet, remplis un bloc. Les liens de téléchargement et de code so
 - Description : Un assistant intelligent conçu pour aider les particuliers et professionnels
   de l'immobilier à qualifier les besoins, rechercher des biens pertinents et faciliter les
   premières étapes d'un projet immobilier.
-- Catégorie : ia
+- Catégorie : IA
 - Libellé de catégorie : Agent IA
 - Icône : 🏠
 - Technologies / mots-clés :
@@ -86,13 +86,17 @@ Pour chaque projet, remplis un bloc. Les liens de téléchargement et de code so
 
 ### Nouveau projet (copier ce bloc)
 
-- Nom :
-- Description :
-- Catégorie : application / programme / site / ia
+- Nom : SiryxCleaner
+- Description : SiryxCleaner est un logiciel Android et Windows qui permet le réel contrôle de l'appareil. C'est un nettoyeur performant et puissant qui offre gratuitement les mêmes fonctionnalités que celles des applis avancées mais payantes
+
+Mon but avec SiryxCleaner n'est pas de concurrencer ces apps payantes, ou de gagner votre confiance, mais elle est de simplement vous aider car c'est le problème que j'ai souvent rencontré. 
+
+Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les problèmes et besoins que je rencontres et vous les partager pour aider aussi ceux qui ont les même problèmes ou besoins que moi 
+- Catégorie : Application Android et Windows
 - Libellé de catégorie :
-- Icône :
-- Technologies / mots-clés :
-  -
+- Icône : ajoute une icône appropriée toi même copilote
+- Technologies / mots-clés : 
+  - 
 - Statut : En cours / Publié / Bientôt
 - Lien de téléchargement :
 - Lien du code source :
