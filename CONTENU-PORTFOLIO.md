@@ -172,4 +172,4 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 
 
 
-  ### Ma mentalité dans la catégorie professionnelle
+  ### Ma mentalité dans la catégorie personnelle et sociale 
