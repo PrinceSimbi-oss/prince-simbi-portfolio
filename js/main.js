@@ -3,11 +3,13 @@
    ════════════════════════════════════════════════════════════════ */
 
 /* ─── Année automatique dans le footer ─── */
-document.getElementById('year').textContent = new Date().getFullYear();
+const year = document.getElementById('year');
+if (year) year.textContent = new Date().getFullYear();
 
 /* ─── Fond de particules animées ─── */
 (function particles() {
   const canvas = document.getElementById('particles');
+  if (!canvas) return;
   const ctx = canvas.getContext('2d');
   let W, H, parts = [];
   const COLORS = ['124,58,237', '34,211,238', '167,139,250'];
@@ -137,32 +139,32 @@ document.getElementById('year').textContent = new Date().getFullYear();
   const burger = document.getElementById('burger');
   const links = document.getElementById('navLinks');
   const toTop = document.getElementById('backToTop');
+  if (!header || !burger || !links) return;
 
   window.addEventListener('scroll', () => {
     header.classList.toggle('scrolled', scrollY > 30);
-    toTop.classList.toggle('show', scrollY > 600);
+    if (toTop) toTop.classList.toggle('show', scrollY > 600);
   }, { passive: true });
 
   burger.addEventListener('click', () => {
-    burger.classList.toggle('open');
-    links.classList.toggle('open');
+    const open = burger.classList.toggle('open');
+    links.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
   });
   links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
     burger.classList.remove('open');
     links.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
   }));
-  toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
+  if (toTop) toTop.addEventListener('click', () => scrollTo({ top: 0, behavior: 'smooth' }));
 
-  const sections = [...document.querySelectorAll('section[id]')];
-  const navAnchors = [...document.querySelectorAll('.nav-links a:not(.nav-cta)')];
-  const spy = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if (e.isIntersecting) {
-        navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
-      }
-    });
-  }, { rootMargin: '-40% 0px -55% 0px' });
-  sections.forEach(s => spy.observe(s));
+  const currentPage = document.body.dataset.page;
+  links.querySelectorAll('[data-page]').forEach(link => {
+    const current = link.dataset.page === currentPage;
+    link.classList.toggle('active', current);
+    if (current) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
 })();
 
 /* ─── Filtres des projets ─── */

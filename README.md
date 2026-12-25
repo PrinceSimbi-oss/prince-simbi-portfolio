@@ -1,7 +1,7 @@
 # 🌐 Prince Simbi — Portfolio Officiel
 
-Mon espace public : projets, ambitions, mentalité, développement personnel et journal d'apprentissage.
-Chaque projet que je lance est publié ici — à découvrir, télécharger et utiliser librement.
+Mon espace public est organisé en plusieurs pages indépendantes : accueil, à propos, projets,
+compétences, mentalité, ambitions, journal et contact.
 
 ## 🚀 Déploiement sur Vercel
 1. Allez sur [vercel.com](https://vercel.com) et connectez votre compte GitHub (`PrinceSimbi-oss`)
@@ -10,14 +10,21 @@ Chaque projet que je lance est publié ici — à découvrir, télécharger et u
 
 ## ✏️ Ajouter un projet
 Ouvrez `js/projects.js`, copiez un bloc dans `PROJECTS`, modifiez le titre, la description,
-les technologies et les liens (`downloadUrl`, `codeUrl`). Le portfolio se met à jour automatiquement.
-Même principe pour `SKILLS` et `JOURNAL_ENTRIES`.
+les technologies et les liens (`downloadUrl`, `codeUrl`). La page `projets.html` se met à jour automatiquement.
+Les compétences sont affichées dans `competences.html` et les entrées du journal dans `journal.html`.
 
 ## 🛠️ Structure
-- `index.html` — structure du site
+- `index.html` — accueil
+- `a-propos.html` — présentation
+- `projets.html` — projets
+- `competences.html` — compétences
+- `mentalite.html` — principes et philosophie
+- `ambitions.html` — objectifs et parcours
+- `journal.html` — journal d'apprentissage
+- `contact.html` — formulaire et coordonnées
 - `css/style.css` — design (thème sombre violet/cyan, animations)
-- `js/projects.js` — ⚙️ **vos données** : projets, compétences, journal
-- `js/main.js` — interactions (particules, machine à écrire, filtres…)
+- `js/projects.js` — ⚙️ données : projets, compétences, journal
+- `js/main.js` — interactions partagées entre les pages
 - `vercel.json` — configuration de déploiement
 
 © Prince Simbi — Tous droits réservés.

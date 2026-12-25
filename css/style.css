@@ -238,12 +238,29 @@ a:hover { color: var(--cyan); }
   font-family: 'JetBrains Mono', monospace; font-size: .85rem;
   color: var(--cyan); letter-spacing: 1px;
 }
-.section-head h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; margin: 14px 0 16px; }
+.section-head h1, .section-head h2 { font-size: clamp(2.2rem, 5vw, 3.4rem); font-weight: 700; margin: 14px 0 16px; }
 .section-desc { color: var(--text-dim); max-width: 620px; margin: 0 auto; }
 .section-desc code, .info-box code {
   background: rgba(124, 58, 237, .18); color: var(--violet-light);
   padding: 2px 8px; border-radius: 6px; font-size: .85em; font-family: 'JetBrains Mono', monospace;
 }
+
+.page-section { min-height: calc(100vh - 140px); padding-top: 150px; }
+.page-links {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px;
+  max-width: 1000px; margin: 0 auto; padding: 0 24px 100px;
+}
+.page-link-card {
+  display: block; padding: 26px; border-radius: var(--radius);
+  background: var(--surface); border: 1px solid var(--border-soft); color: var(--text);
+  transition: var(--transition);
+}
+.page-link-card:hover {
+  color: var(--text); transform: translateY(-5px); border-color: var(--border);
+  box-shadow: 0 18px 40px rgba(124, 58, 237, .18);
+}
+.page-link-card h2 { font-size: 1.2rem; margin-bottom: 8px; }
+.page-link-card p { color: var(--text-dim); font-size: .92rem; }
 
 /* ─── Révélations au scroll ─── */
 .reveal { opacity: 0; transform: translateY(36px); transition: opacity .8s ease, transform .8s ease; }
@@ -274,7 +291,7 @@ a:hover { color: var(--cyan); }
   background: var(--surface-2); display: grid; place-items: center;
   font-family: 'Space Grotesk', sans-serif; font-size: 2.4rem; font-weight: 700;
 }
-.about-card h3 { font-size: 1.5rem; margin-bottom: 6px; }
+.about-card h2, .about-card h3 { font-size: 1.5rem; margin-bottom: 6px; }
 .about-role { color: var(--cyan-light); font-size: .92rem; margin-bottom: 22px; }
 .about-socials { display: flex; justify-content: center; gap: 14px; margin-bottom: 26px; }
 .about-socials a {
@@ -400,7 +417,7 @@ a:hover { color: var(--cyan); }
 .mindset-card:hover { transform: translateY(-6px); border-color: var(--border); }
 .mindset-card:hover::before { transform: scale(1.6); }
 .mindset-icon { font-size: 2.4rem; margin-bottom: 18px; }
-.mindset-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
+.mindset-card h2, .mindset-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
 .mindset-card p { color: var(--text-dim); font-size: .97rem; }
 
 .quote {
@@ -437,7 +454,7 @@ a:hover { color: var(--cyan); }
   font-family: 'JetBrains Mono', monospace; font-size: .8rem; color: var(--cyan);
   text-transform: uppercase; letter-spacing: 1px;
 }
-.timeline-card h3 { font-size: 1.35rem; margin: 8px 0 10px; }
+.timeline-card h2, .timeline-card h3 { font-size: 1.35rem; margin: 8px 0 10px; }
 .timeline-card p { color: var(--text-dim); }
 
 /* ─── Journal ─── */
@@ -477,7 +494,7 @@ a:hover { color: var(--cyan); }
 .form-status.success { color: #34d399; }
 .form-status.error { color: #f87171; }
 
-.contact-info h3 { font-size: 1.4rem; margin-bottom: 22px; }
+.contact-info h2, .contact-info h3 { font-size: 1.4rem; margin-bottom: 22px; }
 .info-line {
   display: flex; align-items: center; gap: 16px;
   padding: 18px 22px; border-radius: 14px; margin-bottom: 14px;
@@ -540,6 +557,7 @@ a:hover { color: var(--cyan); }
 
 @media (max-width: 640px) {
   .section { padding: 76px 0; }
+  .page-section { padding-top: 120px; }
   .form-row { grid-template-columns: 1fr; }
   .hero-stats { gap: 20px; padding: 20px; }
   .stat-divider { display: none; }

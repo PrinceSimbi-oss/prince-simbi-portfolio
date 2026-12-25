@@ -87,6 +87,9 @@ function renderSkills() {
       <span class="skill-level">${s.levelLabel} — ${s.level}%</span>
       <p>${s.text}</p>
     </article>`).join('');
+  grid.querySelectorAll('.skill-fill').forEach(fill => {
+    fill.style.width = `${fill.dataset.level}%`;
+  });
 }
 
 function renderJournal() {

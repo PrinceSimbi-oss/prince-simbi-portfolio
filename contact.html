@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Prince Simbi</title><meta name="description" content="Contacter Prince Simbi pour une question ou une collaboration.">
+<meta name="theme-color" content="#070812"><link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="contact">
+<canvas id="particles"></canvas><div class="grid-overlay"></div><div class="cursor-glow" id="cursorGlow"></div>
+<header class="nav" id="navbar">
+  <a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+    <a href="index.html" data-page="home">Accueil</a><a href="a-propos.html" data-page="about">À propos</a>
+    <a href="projets.html" data-page="projects">Projets</a><a href="competences.html" data-page="skills">Compétences</a>
+    <a href="mentalite.html" data-page="mindset">Mentalité</a><a href="ambitions.html" data-page="goals">Ambitions</a>
+    <a href="journal.html" data-page="journal">Journal</a><a href="contact.html" data-page="contact" class="nav-cta">Me contacter</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main><section class="section page-section"><div class="container">
+  <div class="section-head reveal"><span class="section-tag">// Parlons-en</span><h1>Me <span class="gradient-text">contacter</span></h1><p class="section-desc">Un projet, une collaboration, une question ou simplement envie d'échanger ? Écrivez-moi.</p></div>
+  <div class="contact-grid">
+    <form class="contact-form reveal" id="contactForm">
+      <div class="form-row">
+        <div class="form-group"><label for="fName">Votre nom</label><input type="text" id="fName" name="name" required placeholder="Ex : Marie Dupont"></div>
+        <div class="form-group"><label for="fEmail">Votre email</label><input type="email" id="fEmail" name="email" required placeholder="vous@exemple.com"></div>
+      </div>
+      <div class="form-group"><label for="fSubject">Sujet</label><select id="fSubject" name="subject"><option>Collaboration sur un projet</option><option>Question sur un projet</option><option>Opportunité professionnelle</option><option>Autre demande</option></select></div>
+      <div class="form-group"><label for="fMessage">Message</label><textarea id="fMessage" name="message" rows="5" required placeholder="Bonjour Prince, je vous contacte pour..."></textarea></div>
+      <button type="submit" class="btn btn-primary">Envoyer le message <span class="arrow">→</span></button><p class="form-status" id="formStatus" role="status"></p>
+    </form>
+    <aside class="contact-info reveal">
+      <h2>Retrouvez-moi aussi sur</h2>
+      <a class="info-line" href="https://github.com/PrinceSimbi-oss" target="_blank" rel="noopener"><span class="info-icon">⌨️</span><span><strong>GitHub</strong><small>github.com/PrinceSimbi-oss</small></span></a>
+      <a class="info-line" href="mailto:contact@prince-simbi.dev"><span class="info-icon">✉️</span><span><strong>Email</strong><small>contact@prince-simbi.dev</small></span></a>
+      <a class="info-line" href="projets.html"><span class="info-icon">📦</span><span><strong>Mes projets</strong><small>Découvrez mes créations</small></span></a>
+    </aside>
+  </div>
+</div></section></main>
+<footer class="footer"><div class="container footer-inner"><a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a><p>Construit avec ambition, discipline et passion. © <span id="year"></span> Prince Simbi — Tous droits réservés.</p><div class="footer-links"><a href="projets.html">Projets</a><a href="journal.html">Journal</a><a href="a-propos.html">À propos</a></div></div></footer>
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button><script src="js/main.js"></script>
+</body></html>

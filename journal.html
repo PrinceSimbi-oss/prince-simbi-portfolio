@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Journal — Prince Simbi</title><meta name="description" content="Le journal d'apprentissage et d'évolution de Prince Simbi.">
+<meta name="theme-color" content="#070812"><link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="journal">
+<canvas id="particles"></canvas><div class="grid-overlay"></div><div class="cursor-glow" id="cursorGlow"></div>
+<header class="nav" id="navbar">
+  <a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+    <a href="index.html" data-page="home">Accueil</a><a href="a-propos.html" data-page="about">À propos</a>
+    <a href="projets.html" data-page="projects">Projets</a><a href="competences.html" data-page="skills">Compétences</a>
+    <a href="mentalite.html" data-page="mindset">Mentalité</a><a href="ambitions.html" data-page="goals">Ambitions</a>
+    <a href="journal.html" data-page="journal">Journal</a><a href="contact.html" data-page="contact" class="nav-cta">Me contacter</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main><section class="section section-alt page-section"><div class="container">
+  <div class="section-head reveal"><span class="section-tag">// Mon évolution</span><h1>Journal <span class="gradient-text">d'apprentissage</span></h1><p class="section-desc">Ce que j'apprends et partage, jour après jour. Les entrées se gèrent dans <code>js/projects.js</code>.</p></div>
+  <div class="journal-grid" id="journalGrid"></div>
+</div></section></main>
+<footer class="footer"><div class="container footer-inner"><a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a><p>Construit avec ambition, discipline et passion. © <span id="year"></span> Prince Simbi — Tous droits réservés.</p><div class="footer-links"><a href="projets.html">Projets</a><a href="ambitions.html">Ambitions</a><a href="contact.html">Contact</a></div></div></footer>
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button><script src="js/projects.js"></script><script src="js/main.js"></script>
+</body></html>

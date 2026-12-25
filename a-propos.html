@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — Prince Simbi</title>
+<meta name="description" content="Découvrez le parcours et les valeurs de Prince Simbi.">
+<meta name="theme-color" content="#070812"><link rel="stylesheet" href="css/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body data-page="about">
+<canvas id="particles"></canvas><div class="grid-overlay"></div><div class="cursor-glow" id="cursorGlow"></div>
+<header class="nav" id="navbar">
+  <a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a>
+  <nav class="nav-links" id="navLinks" aria-label="Navigation principale">
+    <a href="index.html" data-page="home">Accueil</a><a href="a-propos.html" data-page="about">À propos</a>
+    <a href="projets.html" data-page="projects">Projets</a><a href="competences.html" data-page="skills">Compétences</a>
+    <a href="mentalite.html" data-page="mindset">Mentalité</a><a href="ambitions.html" data-page="goals">Ambitions</a>
+    <a href="journal.html" data-page="journal">Journal</a><a href="contact.html" data-page="contact" class="nav-cta">Me contacter</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
+</header>
+<main>
+  <section class="section page-section">
+    <div class="container">
+      <div class="section-head reveal"><span class="section-tag">// Qui suis-je</span><h1>À propos de <span class="gradient-text">moi</span></h1></div>
+      <div class="about-grid">
+        <div class="about-card reveal">
+          <div class="about-avatar"><span class="avatar-ring"></span><span class="avatar-initials">PS</span></div>
+          <h2>Prince Simbi</h2><p class="about-role">Créateur · Développeur en devenir · Entrepreneur</p>
+          <div class="about-socials">
+            <a href="https://github.com/PrinceSimbi-oss" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.2.8-.6v-2c-3.2.7-3.9-1.5-3.9-1.5-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.4-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.2 1.2a11 11 0 0 1 5.8 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.1.7.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 1.6.4 1.3.8 2.4.8 1.6v3.9c0 .4.2.7.8.6A11.5 11.5 0 0 0 23.5 12C23.5 5.7 18.3.5 12 .5z"/></svg>
+            </a>
+            <a href="mailto:contact@prince-simbi.dev" aria-label="Email"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></a>
+          </div>
+          <a href="contact.html" class="btn btn-primary btn-sm">Travailler avec moi</a>
+        </div>
+        <div class="about-text reveal">
+          <p class="lead">Bienvenue dans mon espace public. Ici, je partage mon développement personnel, mes ambitions professionnelles, mes projets et ma mentalité.</p>
+          <p>Je suis convaincu que la réussite se construit jour après jour, par l'apprentissage constant, la discipline et la création. Chaque projet que je lance — application, programme ou outil — est publié sur ce portfolio pour que vous puissiez le découvrir.</p>
+          <p>Chaque idée que je partage fait partie de mon parcours. Si vous voulez suivre mon évolution ou collaborer avec moi, vous êtes au bon endroit.</p>
+          <div class="about-values"><span class="chip">🚀 Création</span><span class="chip">📚 Apprentissage continu</span><span class="chip">💪 Discipline</span><span class="chip">🎯 Ambition</span><span class="chip">🤖 Technologie & IA</span><span class="chip">💰 Indépendance financière</span></div>
+        </div>
+      </div>
+      <div class="page-links" style="padding:64px 0 0">
+        <a class="page-link-card" href="competences.html"><h2>Compétences</h2><p>Les domaines que je développe.</p></a>
+        <a class="page-link-card" href="mentalite.html"><h2>Mentalité</h2><p>Les principes qui guident mon travail.</p></a>
+        <a class="page-link-card" href="ambitions.html"><h2>Ambitions</h2><p>Mes objectifs et les prochaines étapes.</p></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a href="index.html" class="logo"><span class="logo-badge">PS</span><span class="logo-text">PRINCE <strong>SIMBI</strong></span></a><p>Construit avec ambition, discipline et passion. © <span id="year"></span> Prince Simbi — Tous droits réservés.</p><div class="footer-links"><a href="projets.html">Projets</a><a href="journal.html">Journal</a><a href="contact.html">Contact</a></div></div></footer>
+<button class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</button><script src="js/main.js"></script>
+</body></html>
