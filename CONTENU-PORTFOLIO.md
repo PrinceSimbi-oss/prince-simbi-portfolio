@@ -199,3 +199,24 @@ Ma mentalité personnelle, mon développement personnel, etc, repose principalem
 
 Chacune de ces choses son liées entre elles et ces toutes c'est chose qui me rende meilleur chaque jour un peu plus. 
 
+- Pourquoi je parle du jugement ? 
+
+Pour moi le jugement est comme un condiment, ou une épice. C'est principalement lui qui influence le goût de l'émotion. 
+
+Un jugement négatif entraîne forcément des émotion négatives, jamais le contraire. Un jugement positif n'entraîne que des émotions simples et positives, et un jugement neutre ou aucun jugement n'entraîne même pas d'émotions particulier, juste de l'intention et du détachement. 
+
+Un jugement porté sur ta propres personne, ex: "Franchement je suis trop faible, j'arriverai jamais à atteindre mes objectifs, je suis trop nul."
+
+Tu portes ce jugement sur toi même simplement parce que tu as manqué à ta parole. 
+
+Constater que tu es faible peut être un fait, ça ce n'est pas un problème, mais rester faible c'est ça qui est un problème. 
+
+Et ce qui t'empêche de te lever c'est simplement parce que tu pense que la vie est dure, que tu n'y arrivera pas. 
+
+Tu n'a aucune obligation de quitter ta marche à 4 pattes à champion du mon des athlètes. 
+
+Juste prendre une toute petite décision, je dis bien toute petite  que tu respect chaque jour sera déjà le début car après avoir compris que tu peux vraiment respecter ta parole sur un détail, tu auras le courage et même l'envi d'augmenter le niveau un tout petit peu, pas d'un grand pas d'un coup, juste un autre petit détail en plus à respecter. 
+
+Peu importe le temps que ça prendra, tu y arrivera tôt ou tard, pas besoin de te comparer aux autres. 
+
+- Ne te compare jamais aux autres ! 
