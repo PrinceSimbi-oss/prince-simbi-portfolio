@@ -170,6 +170,32 @@ Mon but avec ce projet, et tout les autres d'ailleurs, est de résoudre les prob
 
   ### Ma mentalité dans la catégorie professionnelle
 
+- Le succès pour moi ?
+
+Pour moi le succès n'est pas seulement avoir réussi à avoir suffisamment d'agent pour ne plus en manquer. Pour moi la réussite est avant tout, chaque moment où un Homme tient en sa parole, à ses plans et ses objectifs. C'est cette fidélité continu en sa propre parole qui entraîne la véritable réussite, forgé et bâti par sa propre personne. 
+
+Dans le business, c'est exactement la même chose. Pas besoin de faire le plus grand des projets, en se torturant jours et nuits pour le réaliser puis à un moment laisser tomber parce que le projet est trop gros ou trop long. 
+
+Un projet simple et petit mais constant est largement plus impactant, pourquoi ? Parce que ce même petit projet une fois fini, non seulement te rendra plus fière de l'avoir vraiment accompli mais également te donnera envie inconsciemment de rajouter quelque chose, ce qui agrandira le projet un peu plus encore et encore jusqu'à atteindre un niveau encore supérieur au niveau du gros projet impressionnant que tu avais choisi à la base mais que tu as finalement abandonné. 
+
+Quand je l'ai compris, je n'ai plus jamais réalisé mes projets de la même façon. L'ambition principal que j'avais c'est encore amplifié. 
+
+- Ce que je pense de tout être humain :
+
+Honnêtement, je pense que absolument tout être humain est capable d'être celui qu'il désire être.  
+
+La phrase en laquelle je crois le plus, c'est: ### Rien n'est Impossible 
+
+Je suis capable de faire réellement tout ce que j'ai pour ambition de faire, et vous aussi. 
+
+Pour croire à cette phrase, tout dépend simplement de son angle de perception. 
 
 
-  ### Ma mentalité dans la catégorie personnelle et sociale 
+
+  ### Ma mentalité dans la catégorie personnelle et sociale
+
+
+Ma mentalité personnelle, mon développement personnel, etc, repose principalement sur certains principes majeurs... " le jugement, la paix, la lucidité, La Vérité, les émotions "
+
+Chacune de ces choses son liées entre elles et ces toutes c'est chose qui me rende meilleur chaque jour un peu plus. 
+
